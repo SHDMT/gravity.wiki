@@ -50,3 +50,64 @@ docker exec -it g1 bash  //进入容器g1
 logmonitor.sh //查看日志
 ```
 
+## 6.设置宿主机到镜像的路由
+
+```
+
+```
+
+## 7.安装钱包
+
+#### 7.1 下载钱包代码
+
+```
+git clone https://github.com/SHDMT/gwallet-GUI.git
+cd gwallet-GUI
+git checkout release-0.1
+```
+
+#### 7.2  安装钱包
+
+```
+待补充。。。。。
+```
+
+#### 7.3 配置本地config.yaml
+
+ 	7.3.1. 在以下目录下建立gravity文件夹
+
+​                 C:\Users\用户名\AppData\Local\
+
+​        7.3.2. 把gravity项目的config.yaml文件copy到gravity文件夹下
+
+
+
+#### 7.4 启动钱包
+
+​	
+
+```
+cd gwallet-GUI
+npm start
+```
+
+
+
+
+
+## 0.备注: 
+
+#### 	0.1 恢复有钱钱包的助记词
+
+```
+cowbell handiwork tempest puberty absurd maverick soybean recipe repay pedigree snapshot Montana offload monument flytrap combustion kickoff autopsy choking fascinate assume paragon buzzard gossamer preclude getaway offload Pandora drunken document crucial Babylon woodlark
+```
+
+#### 	0.2 删除镜像
+
+```
+cd gravity/docker/docker-compose
+docker-compose stop
+docker-compose rm -f 
+```
+
