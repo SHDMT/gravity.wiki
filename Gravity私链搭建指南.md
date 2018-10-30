@@ -1,5 +1,4 @@
-
-  ## 1.下载并安装docker
+## 1.下载并安装docker
 
 ```
 https://docs.docker.com/docker-for-windows/install/
@@ -49,9 +48,4 @@ docker exec g7 bash -c "gravity-cli startmining -n 1"
 docker exec -it g1 bash  //进入容器g1
 logmonitor.sh //查看日志
 ```
-
-
-
-
-
 
