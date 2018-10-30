@@ -1,25 +1,56 @@
-# 1. 下载并修改config.yaml文件
-## 1.1 
-1.1 为gravity项目创建数据存储目录
-windows 系统下路径为： ~/AppData/Local/gravity
-Mac 系统下路径为：     ~/Aplication Support/gravity
-Linux 系统下路径为：   ~/.gravity
 
-1.2 修改 config.yaml 文件
+  ## 1.下载并安装docker
+
+```
+https://docs.docker.com/docker-for-windows/install/
+```
+
+## 2.下载代码
+
+```
+git clone https://github.com/SHDMT/gravity.git 
+git checkout release-0.1
+```
+
+## 3.启动docker节点
+
+#### 3.1. 获取镜像
+
+```
+docker pull shdmt/gravity   //获取镜像
+docker images  //确认
+```
+
+#### 3.2.  启动镜像
+
+```
+cd docker
+docker-compose up -d  //启动
+docker ps  //确认
+```
 
 
-设置不使用UPNP：
 
-设置要链接的节点：（建议创世委员会之间互连）
-如下图：
+## 4.开启容器(g1-g7)的挖矿
 
-设置不适用DNSseed:
+```
+docker exec g1 bash -c "gravity-cli startmining -n 1"
+docker exec g2 bash -c "gravity-cli startmining -n 1"
+docker exec g3 bash -c "gravity-cli startmining -n 1"
+docker exec g4 bash -c "gravity-cli startmining -n 1"
+docker exec g5 bash -c "gravity-cli startmining -n 1"
+docker exec g6 bash -c "gravity-cli startmining -n 1"
+docker exec g7 bash -c "gravity-cli startmining -n 1"
+```
 
-修改LocallIP：
+## 5.进入任意节点查看日志
 
-修改MiningAddress：
-  如下图：
-  
+```
+docker exec -it g1 bash  //进入容器g1
+logmonitor.sh //查看日志
+```
+
+
 
 
 
