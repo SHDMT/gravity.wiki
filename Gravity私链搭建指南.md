@@ -8,6 +8,7 @@ https://docs.docker.com/docker-for-windows/install/
 
 ```
 git clone https://github.com/SHDMT/gravity.git 
+cd gravity
 git checkout release-0.1
 ```
 
@@ -23,7 +24,7 @@ docker images  //确认
 #### 3.2.  启动镜像
 
 ```
-cd docker
+cd docker/docker-compose
 docker-compose up -d  //启动
 docker ps  //确认
 ```
