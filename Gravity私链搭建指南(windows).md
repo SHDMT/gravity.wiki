@@ -62,7 +62,7 @@ logmonitor.sh //查看日志
 
  	7.3.1. 在C:\Users\用户名\AppData\Local\目录下建立gravity文件夹
 
-​      	7.3.2. 把gravity项目的config.yaml文件copy到gravity文件夹下
+​	 7.3.2. 把gravity项目的config.yaml文件copy到gravity文件夹下
 
 #### 7.4 安装钱包
 
