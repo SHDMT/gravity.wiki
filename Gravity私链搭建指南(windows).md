@@ -61,15 +61,12 @@ route add 172.0.0.0 255.0.0.0 10.0.75.2
 #### 7.1 配置config.yaml
 
  	7.1.1. 在 C:\Users\用户名\AppData\Local\目录下建立gravity文件夹
-​                
-​        7.1.2. 把gravity项目的config.yaml文件copy到gravity文件夹下
+ 	7.1.2. 把gravity项目的config.yaml文件copy到gravity文件夹下
 
+#### 7.2 启动钱包
 
-#### 7.4 启动钱包
+ 	参考： https://github.com/SHDMT/gwallet-GUI/wiki/%E9%92%B1%E5%8C%85GUI%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97
 
-```
-参考： https://github.com/SHDMT/gwallet-GUI/wiki/%E9%92%B1%E5%8C%85GUI%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97
-```
 
 
 
