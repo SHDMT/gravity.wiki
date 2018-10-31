@@ -50,7 +50,7 @@ docker exec -it g1 bash  //进入容器g1
 logmonitor.sh //查看日志
 ```
 
-## 6.设置宿主机到镜像的路由
+## 6.设置宿主机到镜像的路由(需要管理员权限)
 
 ```
 route add 172.0.0.0 mask 255.0.0.0 10.0.75.2
@@ -64,7 +64,7 @@ route add 172.0.0.0 mask 255.0.0.0 10.0.75.2
 
 ​	7.3.2. 把gravity项目的config.yaml文件copy到gravity文件夹下
 
-​	7.3.3. 修改localIP的127.0.0.1到本地内网IP地址
+​	7.3.3. 修改config.yaml文件里的localIP，把127.0.0.1修改成本地内网的IP地址
 
 ​	
 
