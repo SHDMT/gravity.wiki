@@ -53,24 +53,24 @@ logmonitor.sh //查看日志
 ## 6.设置宿主机到镜像的路由
 
 ```
-route add 172.0.0.0 255.0.0.0 10.0.75.2
+
 ```
 
 ## 7.安装钱包
 
-#### 7.1 配置config.yaml
+#### 7.1 配置本地config.yaml
 
- 	7.1.1. 在 C:\Users\用户名\AppData\Local\目录下建立gravity文件夹
- 	7.1.2. 把gravity项目的config.yaml文件copy到gravity文件夹下
+#####  	7.3.1. 在C:\Users\用户名\AppData\Local\目录下建立gravity文件夹
 
-#### 7.2 启动钱包
+#####       	7.3.2. 把gravity项目的config.yaml文件copy到gravity文件夹下
 
- 	参考： https://github.com/SHDMT/gwallet-GUI/wiki/%E9%92%B1%E5%8C%85GUI%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97
+#### 7.4 安装钱包
+
+##### 参考https://github.com/SHDMT/gwallet-GUI/wiki/%E9%92%B1%E5%8C%85GUI%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97
 
 
 
-
-## 0.其他: 
+## 0.备注: 
 
 #### 	0.1 恢复有钱钱包的助记词
 
@@ -85,4 +85,3 @@ cd gravity/docker/docker-compose
 docker-compose stop
 docker-compose rm -f 
 ```
-
