@@ -58,32 +58,18 @@ route add 172.0.0.0 255.0.0.0 10.0.75.2
 
 ## 7.安装钱包
 
-#### 7.1 下载并安装钱包代码
+#### 7.1 配置config.yaml
 
-```
-参考： https://github.com/SHDMT/gwallet-GUI/wiki/%E9%92%B1%E5%8C%85GUI%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97
-```
-
-#### 7.2 配置本地config.yaml
-
- 	7.3.1. 在以下目录下建立gravity文件夹
-
-​                 C:\Users\用户名\AppData\Local\
-
-​        7.3.2. 把gravity项目的config.yaml文件copy到gravity文件夹下
-
+ 	7.1.1. 在 C:\Users\用户名\AppData\Local\目录下建立gravity文件夹
+​                
+​        7.1.2. 把gravity项目的config.yaml文件copy到gravity文件夹下
 
 
 #### 7.4 启动钱包
 
-​	
-
 ```
-cd gwallet-GUI
-npm start
+参考： https://github.com/SHDMT/gwallet-GUI/wiki/%E9%92%B1%E5%8C%85GUI%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97
 ```
-
-
 
 
 
