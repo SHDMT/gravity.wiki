@@ -58,18 +58,10 @@ route add 172.0.0.0 255.0.0.0 10.0.75.2
 
 ## 7.安装钱包
 
-#### 7.1 下载钱包代码
+#### 7.1 下载并安装钱包代码
 
 ```
-git clone https://github.com/SHDMT/gwallet-GUI.git
-cd gwallet-GUI
-git checkout release-0.1
-```
-
-#### 7.2  安装钱包
-
-```
-待补充。。。。。
+参考： https://github.com/SHDMT/gwallet-GUI/wiki/%E9%92%B1%E5%8C%85GUI%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97
 ```
 
 #### 7.3 配置本地config.yaml
