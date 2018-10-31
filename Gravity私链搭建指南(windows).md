@@ -103,7 +103,7 @@ npm start
 cowbell handiwork tempest puberty absurd maverick soybean recipe repay pedigree snapshot Montana offload monument flytrap combustion kickoff autopsy choking fascinate assume paragon buzzard gossamer preclude getaway offload Pandora drunken document crucial Babylon woodlark
 ```
 
-#### 	0.2 删除镜像
+#### 	0.2 删除容器
 
 ```
 cd gravity/docker/docker-compose
