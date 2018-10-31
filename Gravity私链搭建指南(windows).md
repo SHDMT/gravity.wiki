@@ -60,7 +60,7 @@ route add 172.0.0.0 mask 255.0.0.0 10.0.75.2
 
 #### 7.1 配置本地config.yaml
 
- 	7.3.1. 在C:\Users\用户名\AppData\Local\目录下建立gravity文件夹
+​	7.3.1. 在C:\Users\用户名\AppData\Local\目录下建立gravity文件夹
 
 ​	7.3.2. 把gravity项目的config.yaml文件copy到gravity文件夹下
 
