@@ -34,13 +34,13 @@ docker ps  //确认
 ## 4.开启容器(g1-g7)的挖矿
 
 ```
-docker exec g1 bash -c "gravity-cli startmining -n 1"
-docker exec g2 bash -c "gravity-cli startmining -n 1"
-docker exec g3 bash -c "gravity-cli startmining -n 1"
-docker exec g4 bash -c "gravity-cli startmining -n 1"
-docker exec g5 bash -c "gravity-cli startmining -n 1"
-docker exec g6 bash -c "gravity-cli startmining -n 1"
-docker exec g7 bash -c "gravity-cli startmining -n 1"
+docker exec g1 bash -c "gravity-cli startmining -t 1"
+docker exec g2 bash -c "gravity-cli startmining -t 1"
+docker exec g3 bash -c "gravity-cli startmining -t 1"
+docker exec g4 bash -c "gravity-cli startmining -t 1"
+docker exec g5 bash -c "gravity-cli startmining -t 1"
+docker exec g6 bash -c "gravity-cli startmining -t 1"
+docker exec g7 bash -c "gravity-cli startmining -t 1"
 ```
 
 ## 5.进入任意节点查看日志
