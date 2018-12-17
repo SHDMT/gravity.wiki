@@ -80,7 +80,7 @@ LocalIp: '127.0.0.1'
 
 
 
-#### 7.4 安装钱包
+#### 7.2 安装钱包
 
 参考https://github.com/SHDMT/gwallet-GUI/wiki/%E9%92%B1%E5%8C%85GUI%E7%BC%96%E8%AF%91%E6%8C%87%E5%8D%97
 
